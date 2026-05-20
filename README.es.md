@@ -11,7 +11,7 @@
 
 Sigue las siguientes instrucciones:
 
-1. Crear un nuevo repositorio haciendo fork en el [proyecto de Git](https://github.com/4GeeksAcademy/interacting-with-api-python-project-tutorial) o [haciendo clic aquí](https://github.com/4GeeksAcademy/interacting-with-api-python-project-tutorial/fork).
+1. Clona o haz fork de este repositorio: [matthewkane-ml/API_MTK](https://github.com/matthewkane-ml/API_MTK).
 2. Abre el repositorio creado recientemente en Codespace usando la [extensión del botón de Codespace](https://docs.github.com/es/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository#creating-a-codespace-for-a-repository).
 3. Una vez que el VSCode del Codespace haya terminado de abrirse, comienza tu proyecto siguiendo las instrucciones a continuación.
 
@@ -20,12 +20,12 @@ Sigue las siguientes instrucciones:
 1. **Lee el archivo `./INSTRUCTIONS.es.md`** para conocer los pasos detallados del proyecto.  
 2. **Desarrolla tu solución en `./src/explore.ipynb`**. Cuando estes en el archivo `./src/explore.ipynb`, asegúrate de **seleccionar el kernel adecuado**. Al abrir el notebook, aparecerá un mensaje en la parte superior indicando **"Select Kernel"**. Haz clic en **"Select Kernel"** (como se muestra en la imagen).       
 
-    ![image-kernel](https://github.com/4GeeksAcademy/probability-exercises-project-in-python/blob/main/assets/image-kernel.png?raw=true)
+    ![image-kernel](https://github.com/matthewkane-ml/API_MTK/blob/main/assets/image-kernel.png?raw=true)
 
     Se mostrará una lista con las opciones disponibles. Selecciona **"Python Environments"** y elige la versión de Python que deseas utilizar. Asegúrate de seleccionar la versión especificada en el archivo `devcontainer.json`, ya que esta es la recomendada para el proyecto.
 
 
-    ![image-devcontainer](https://github.com/4GeeksAcademy/probability-exercises-project-in-python/blob/main/assets/devcontainer-image.png?raw=true)
+    ![image-devcontainer](https://github.com/matthewkane-ml/API_MTK/blob/main/assets/devcontainer-image.png?raw=true)
 
 ¡Sigue estos pasos y avanza con el proyecto de manera estructurada! 🚀
 
@@ -33,5 +33,5 @@ Sigue las siguientes instrucciones:
 
 ## 🚛 Cómo entregar este proyecto
 
-Una vez que hayas terminado de resolver el caso práctico, asegúrate de confirmar tus cambios, haz `push` a tu repositorio y ve a 4Geeks.com para subir el enlace del repositorio.
+Una vez que hayas terminado de resolver el caso práctico, asegúrate de confirmar tus cambios y haz `push` a tu repositorio.
 
